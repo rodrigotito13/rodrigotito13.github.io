@@ -244,7 +244,7 @@
 <header>
   <div class="head-inner">
     <h1>Projeto Mirage</h1>
-    <div class="head-sub">Atualizado em 25/11/2026</div>
+    <div class="head-sub">Atualizado em 29/11/2026</div>
   </div>
 </header>
 
@@ -333,7 +333,7 @@
    DADOS DA OBRA — cada novo custo entra neste array
    forma: 'boleto' | 'cartao' | 'vista'
 ===================================================== */
-const HOJE = new Date('2026-11-25T12:00:00');
+const HOJE = new Date('2026-11-29T12:00:00');
 
 const CUSTOS = [
   {
@@ -523,6 +523,17 @@ const CUSTOS = [
     })
   },
   {
+    nome: 'Slide Portas — Portas Prontas',
+    detalhe: 'Cartão de crédito em 12× sem juros · 1ª parcela em 26/11/2026',
+    forma: 'cartao',
+    total: 59890.00,
+    parcelas: Array.from({length:12}, (_,i) => {
+      const d = new Date(2026, 10, 26); // 1ª parcela paga em 26/11/2026
+      d.setMonth(d.getMonth() + i);
+      return { data: d, valor: i < 11 ? 4990.83 : 4990.87 };
+    })
+  },
+  {
     nome: 'Itens Diversos',
     detalhe: 'Compras avulsas para o apartamento',
     forma: 'cartao',
@@ -569,14 +580,9 @@ const PREVISTOS = [
     total: 79400.00
   },
   {
-    nome: 'Slide Portas — Portas Prontas',
-    detalhe: 'Valor negociado · cartão em 12× sem juros · cronograma a definir',
-    total: 59890.00
-  },
-  {
     nome: 'Omnia Inox — Ralos',
-    detalhe: 'Proposta: 1× a combinar (inclui frete)',
-    total: 7826.48
+    detalhe: 'Valor negociado · cartão em 6× · cronograma a definir',
+    total: 11306.00
   },
   {
     nome: 'NS Piscinas — Sauna a Vapor',
