@@ -244,7 +244,7 @@
 <header>
   <div class="head-inner">
     <h1>Projeto Mirage</h1>
-    <div class="head-sub">Atualizado em 02/12/2026</div>
+    <div class="head-sub">Atualizado em 17/12/2026</div>
   </div>
 </header>
 
@@ -333,7 +333,7 @@
    DADOS DA OBRA — cada novo custo entra neste array
    forma: 'boleto' | 'cartao' | 'vista'
 ===================================================== */
-const HOJE = new Date('2026-12-02T12:00:00');
+const HOJE = new Date('2026-12-17T12:00:00');
 
 const CUSTOS = [
   {
@@ -556,6 +556,15 @@ const CUSTOS = [
     })
   },
   {
+    nome: 'Portobello — Revestimento Banho de Serviço',
+    detalhe: 'Pago à vista no Pix em 17/12/2026 (desconto sobre os R$ 2.984,41 propostos)',
+    forma: 'vista',
+    total: 2835.19,
+    parcelas: [
+      { data: new Date(2026, 11, 17), valor: 2835.19, desc: 'À vista no Pix' }
+    ]
+  },
+  {
     nome: 'Itens Diversos',
     detalhe: 'Compras avulsas para o apartamento',
     forma: 'cartao',
@@ -576,7 +585,7 @@ const PREVISTOS = [
   {
     nome: 'Eletrodomésticos',
     detalhe: 'Condições de pagamento a definir',
-    total: 143990.00,
+    total: 123000.00,
     quem: 'tito'
   },
   {
@@ -600,11 +609,6 @@ const PREVISTOS = [
     nome: 'NS Piscinas — Sauna a Vapor',
     detalhe: 'Proposta: à vista',
     total: 5275.00
-  },
-  {
-    nome: 'Portobello — Revestimento Banho de Serviço',
-    detalhe: 'Proposta: 4× de R$ 746,10 no cartão (inclui frete)',
-    total: 2984.41
   }
 ];
 
